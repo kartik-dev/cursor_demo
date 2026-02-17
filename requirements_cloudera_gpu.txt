@@ -1,0 +1,19 @@
+# Dependencies for NVIDIA GPU in Cloudera Machine Learning (CML)
+# Install with: pip install -r requirements_cloudera_gpu.txt
+
+# PyTorch (for cloudera_gpu_pytorch.py)
+# Note: In CML, use the GPU runtime which has CUDA pre-installed.
+# For CUDA 11.x: pip install torch torchvision
+# For CUDA 12.x: pip install torch torchvision
+torch>=2.0.0
+torchvision>=0.15.0
+
+# TensorFlow (for cloudera_gpu_tensorflow.py)
+# TensorFlow 2.x has built-in GPU support via tensorflow package
+tensorflow>=2.12.0
+
+# Common dependencies
+scikit-learn>=1.0.0
+pandas>=1.5.0
+matplotlib>=3.5.0
+numpy>=1.21.0
